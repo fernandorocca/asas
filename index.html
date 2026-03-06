@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensaje de Oportunidades - COOPERATIVA KORI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Estilos Generales y Fondo Celeste Claro */
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #1a4780;
+            background-color: #f0f8ff; 
+            padding: 20px;
+        }
+        /* Contenedor Principal (Tarjeta Blanca con Borde Celeste) */
+        .card-container {
+            max-width: 650px;
+            margin: 0 auto;
+            padding: 30px;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 50, 100, 0.1);
+            border: 2px solid #b3e0ff;
+        }
+        
+        /* Cabecera */
+        .header-modern {
+            text-align: center;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #009CDF; 
+        }
+        .header-modern h1 {
+            color: #009CDF; 
+            margin: 0;
+            font-size: 1.8em;
+            font-weight: 700;
+        }
+        .header-modern .date-location {
+            font-size: 0.85em;
+            color: #4a6a8c;
+            margin-top: 5px;
+        }
+
+        /* Estilo para el Logo */
+        .logo-container {
+            margin-bottom: 10px;
+        }
+        .logo-container img {
+            max-width: 200px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+        
+        /* Saludo y Párrafos */
+        .greeting {
+            font-size: 1.1em;
+            font-weight: 600;
+            color: #009CDF;
+            margin-bottom: 15px;
+        }
+
+        /* Bloques de Listas (Beneficios y Recomendaciones) */
+        .benefits-section, .recomendation-section {
+            margin: 30px 0;
+            padding: 15px;
+            background-color: #e6faff; 
+            border-radius: 8px;
+        }
+        .benefits-list, .recomendation-list {
+            list-style-type: none;
+            padding: 0;
+        }
+        .benefits-list li, .recomendation-list li {
+            position: relative;
+            padding: 10px 0 10px 40px;
+            margin-bottom: 8px;
+            background-color: #ffffff;
+            border-left: 5px solid #00c3ff; 
+            border-radius: 4px;
+            box-shadow: 0 1px 3px rgba(0, 50, 100, 0.1);
+            font-size: 0.95em; 
+        }
+        .benefits-list li:before, .recomendation-list li:before {
+            content: '🔹'; 
+            position: absolute;
+            left: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.1em;
+        }
+        
+        /* Pie de página y Firma */
+        .cta-footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #cceeff; 
+        }
+        .signature {
+            margin-top: 20px;
+            text-align: center;
+        }
+        .signature .coopac {
+            font-size: 1.2em;
+            font-weight: 700;
+            color: #009CDF;
+        }
+
+        /* ==================================== */
+        /* RESPONSIVE DESIGN (Media Queries) */
+        /* ==================================== */
+
+        @media (max-width: 600px) {
+            body {
+                padding: 10px; /* Menos padding en móviles */
+            }
+            .card-container {
+                padding: 20px; /* Menos padding interno */
+                border-radius: 0; /* Opción: hacer la tarjeta de ancho completo */
+                box-shadow: none; /* Opción: quitar sombra para diseño full-width */
+                border: none; /* Opción: quitar borde para diseño full-width */
+                max-width: 100%; /* Asegura que ocupe todo el ancho disponible */
+            }
+            .header-modern h1 {
+                font-size: 1.5em; /* Título más pequeño */
+            }
+            .greeting p {
+                font-size: 1em; /* Ajuste del saludo */
+            }
+            .benefits-list li, .recomendation-list li {
+                padding: 10px 10px 10px 35px; /* Menos padding a la izquierda */
+                font-size: 0.9em; /* Texto de lista más pequeño */
+            }
+            .benefits-list li:before, .recomendation-list li:before {
+                 left: 5px; /* Mover el icono más a la izquierda */
+            }
+            .logo-container img {
+                max-width: 150px; /* Reducir el logo en dispositivos pequeños */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card-container">
+        <div class="header-modern">
+            <div class="logo-container">
+                <img src="https://kori.pe/wp-content/themes/kori/img/logo.svg" alt="Logo de COOPERATIVA KORI"> 
+            </div>
+            <h1>COOPERATIVA KORI</h1>
+            <p class="date-location">Lima, <span id="fecha-actual"></span></p>
+        </div>
+
+        <div class="greeting">
+            <p>Estimada Socia</p>
+            <p>Integrante del Comité</p>
+        </div>
+
+        <p>En KORI confiamos en tu capacidad para generar oportunidades y en el liderazgo que ejerces dentro de tu grupo. Como integrante del comité, eres un referente para las demás socias, y tu ejemplo impulsa el crecimiento de todas.</p>
+
+        <p>Sabemos que el camino financiero trae retos, pero también grandes recompensas. Mantener un buen historial crediticio no es solo un requisito: es una puerta abierta para tus metas y para la tranquilidad de tu familia.</p>
+
+        <div class="benefits-section">
+            <ul class="benefits-list">
+                <li>Te acerca a objetivos importantes como fortalecer tu negocio o mejorar tu hogar.</li>
+                <li>Te convierte en un modelo de disciplina y responsabilidad.</li>
+                <li>Te brinda confianza al ser reconocida como una mujer que cumple.</li>
+            </ul>
+        </div>
+        
+        <p>Por otro lado, cuando dejamos de cumplir con nuestras obligaciones, algunas oportunidades se limitan, por eso queremos acompañarte con algunas recomendaciones:</p>
+
+        <div class="recomendation-section">
+            <ul class="recomendation-list">
+                <li>Consulta el estado de tus deudas para saber exactamente cuánto debes.</li>
+                <li>Acércate a cada institución; muchas ofrecen opciones de refinanciamiento o reprogramación.</li>
+                <li>Evita asumir nuevas deudas mientras regularizas lo pendiente.</li>
+            </ul>
+        </div>
+        
+        <p>Eres líder y tu ejemplo marca el rumbo de tu grupo. Tus decisiones inspiran y muestran que sí es posible avanzar con responsabilidad.</p>
+
+        <div class="cta-footer">
+            <p style="font-weight: 600; color: #009CDF;">Desde KORI estamos contigo. Te animamos a regularizar tus obligaciones con otras entidades para que todo el sistema financiero reconozca tu esfuerzo, tal como lo hacemos nosotros.</p>
+            
+            </div>
+
+        <div class="signature">
+            <p style="margin-bottom: 0;">Atentamente,</p>
+            <p class="coopac">COOPAC KORI</p>
+        </div>
+    </div>
+
+    <script>
+        function actualizarFecha() {
+            const fecha = new Date();
+            const opciones = { day: '2-digit', month: 'long', year: 'numeric' };
+            // Formatea la fecha como "06 de marzo de 2026"
+            const fechaTexto = fecha.toLocaleDateString('es-ES', opciones);
+            document.getElementById('fecha-actual').textContent = fechaTexto;
+        }
+        actualizarFecha();
+    </script>
+
+</body>
+</html>
